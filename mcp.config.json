@@ -1,0 +1,7 @@
+{
+  "browser": "chromium",
+  "headless": false,
+  "port": 8080,
+  "outputDir": "mcp-output",
+  "saveTrace": true
+}
