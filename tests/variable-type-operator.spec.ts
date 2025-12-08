@@ -19,11 +19,11 @@ test('Verify login with the invalid username ', async ({ page }) => {
 
     await loginButton.click()
 
-    let username = "8369050973"; // Login using the mobile number
+    //let username = "8369050973"; // Login using the mobile number
 
-    const inputLocator = page.locator('form').filter({hasText : 'Enter Email/Mobile numberBy'}).getByRole('textbox')
+   // const inputLocator = page.locator('form').filter({hasText : 'Enter Email/Mobile numberBy'}).getByRole('textbox')
 
-    await inputLocator.fill(username)
+    //await inputLocator.fill(username)
 
     const requestOTP = page.getByRole('button',{name : 'Request OTP'})
 
